@@ -78,8 +78,8 @@ região não deve cair à metade da sua mediana dos 14 dias anteriores.
 | Geração verificada | 2.214 |
 | **Geração de referência** | **816** |
 
-Com a verificada, **1.843 alertas a mais** aparecem só porque a rede mandou a
-usina reduzir. Com a referência, o corte sai da conta, e o que sobra é
+**1.843 alertas só aparecem pela verificada**: a queda daquele dia veio do
+corte que a rede mandou fazer, não da usina. Com a referência, o corte sai da conta, e o que sobra é
 falha, manutenção ou problema de medição. Dos 816:
 
 - 79 coincidem com queda da disponibilidade declarada pela usina;

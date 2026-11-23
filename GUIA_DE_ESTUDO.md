@@ -79,7 +79,8 @@ todas juntas, e a participação de cada uma não muda.
 
 **"E o corte da rede?"**
 É o centro do projeto. Com a geração verificada saíram 2.214 alertas; com a
-referência, 816. A diferença, 1.843, é corte da rede que pareceria falha.
+referência, 816. Dos alertas da verificada, 1.843 não aparecem pela
+referência: é corte da rede que pareceria falha.
 
 **"Como você garante que o dado que você baixou é o que você analisou?"**
 Manifesto com SHA-256 e data de cada arquivo, download só do bucket oficial
