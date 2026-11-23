@@ -1,0 +1,41 @@
+# P7: Previsão de energia solar e alerta de falha, com dado aberto do ONS.
+#
+# Usa a base de restrição de operação (constrained-off) das usinas
+# fotovoltaicas do Nordeste: geração verificada, geração de referência (o que
+# a usina geraria sem corte) e o motivo do corte. Prevê o recurso do dia
+# seguinte, mede quanto foi cortado e alerta usina que gera abaixo das
+# vizinhas sem que a rede explique.
+
+[project]
+name = "energia-solar"
+version = "1.0.0"
+description = "P7: previsão D+1, corte de geração e alerta de falha em usinas solares do ONS"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "shared",
+    "numpy>=2.0",
+    "pandas>=2.2",
+    "pyarrow>=17",
+    "lightgbm>=4.5",
+    "httpx>=0.27",
+    "typer>=0.15",
+    "rich>=13.9",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/energia_solar"]
+
+[tool.uv.sources]
+shared = { workspace = true }
+
+[tool.coverage.run]
+source_pkgs = ["energia_solar"]
+branch = true
+
+[tool.coverage.report]
+show_missing = true
+fail_under = 85
