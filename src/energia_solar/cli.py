@@ -22,6 +22,7 @@ from energia_solar.application.corte import por_hora, por_mes, por_razao
 from energia_solar.application.previsao import Backtest, backtest
 from energia_solar.domain.serie import serie_horaria
 from energia_solar.infrastructure.ons import Mes, baixar, ler, meses_entre
+from shared.execucao import atual, medir
 from shared.registro import configurar
 from shared.resultados import gravar_resultados
 
@@ -91,6 +92,7 @@ def backtest_comando(serie: Annotated[Path, typer.Option()] = SERIE_DERIVADA) ->
 
 
 @app.command("analisar")
+@medir("p7", "analisar")
 def analisar_comando(
     inicio: Annotated[str, typer.Option(help="AAAA-MM")] = INICIO,
     fim: Annotated[str, typer.Option(help="AAAA-MM")] = FIM,
@@ -102,6 +104,8 @@ def analisar_comando(
     meses = meses_entre(_mes(inicio), _mes(fim))
     base = ler(pasta, meses)
     serie = serie_horaria(base)
+    atual().contar("lidas", len(base))
+    atual().contar("horas_na_serie", len(serie))
     serie_destino.parent.mkdir(parents=True, exist_ok=True)
     serie.to_parquet(serie_destino)
 
