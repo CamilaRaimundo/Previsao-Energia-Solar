@@ -134,6 +134,7 @@ def test_linha_de_comando_de_ponta_a_ponta(tmp_path, fabrica, monkeypatch):
     dados = json.loads(destino.read_text(encoding="utf-8"))
     assert dados["usinas"] == 3
     assert dados["alertas"]["pela_referencia"] == 0
+    assert dados["alertas"]["so_pela_verificada"] == 0
     assert dados["corte"]["fracao_cortada"] == 0.0
     assert set(dados["backtest"]["skill_contra_persistencia"]) == {
         "persistencia",

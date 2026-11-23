@@ -145,6 +145,10 @@ def analisar_comando(
             "alertas": {
                 "pela_referencia": len(pela_referencia),
                 "pela_verificada": len(pela_verificada),
+                "so_pela_verificada": len(
+                    {(a.usina, a.dia) for a in pela_verificada}
+                    - {(a.usina, a.dia) for a in pela_referencia}
+                ),
                 "usinas_com_alerta": len({a.usina for a in pela_referencia}),
                 "por_motivo": {m.value: motivos.get(m, 0) for m in Motivo},
             },
