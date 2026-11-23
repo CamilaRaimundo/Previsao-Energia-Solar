@@ -1,0 +1,451 @@
+{
+  "alertas": {
+    "pela_referencia": 816,
+    "pela_verificada": 2214,
+    "por_motivo": {
+      "indisponibilidade declarada": 79,
+      "queda sem indisponibilidade declarada": 737
+    },
+    "usinas_com_alerta": 52
+  },
+  "backtest": {
+    "por_mes": [
+      {
+        "lightgbm": {
+          "mae": 478.99845168871497,
+          "nmae": 0.12351992602331338,
+          "observacoes": 496,
+          "rmse": 695.9910931993124
+        },
+        "media_7d": {
+          "mae": 557.4919490398626,
+          "nmae": 0.14376114173485327,
+          "observacoes": 496,
+          "rmse": 790.7258301041443
+        },
+        "mes": "2026-01",
+        "persistencia": {
+          "mae": 423.95197177419357,
+          "nmae": 0.10932502183747658,
+          "observacoes": 496,
+          "rmse": 643.4575827567371
+        }
+      },
+      {
+        "lightgbm": {
+          "mae": 457.25490631362385,
+          "nmae": 0.12896035560272345,
+          "observacoes": 471,
+          "rmse": 676.950410594158
+        },
+        "media_7d": {
+          "mae": 451.8349247566673,
+          "nmae": 0.12743174926237746,
+          "observacoes": 471,
+          "rmse": 689.2652756056721
+        },
+        "mes": "2026-02",
+        "persistencia": {
+          "mae": 470.3998545647558,
+          "nmae": 0.13266764704440934,
+          "observacoes": 471,
+          "rmse": 702.3109739753203
+        }
+      },
+      {
+        "lightgbm": {
+          "mae": 455.2350451708359,
+          "nmae": 0.10630337830766631,
+          "observacoes": 487,
+          "rmse": 683.5470359832291
+        },
+        "media_7d": {
+          "mae": 507.38620628223305,
+          "nmae": 0.11848136123674523,
+          "observacoes": 487,
+          "rmse": 772.730023635664
+        },
+        "mes": "2026-03",
+        "persistencia": {
+          "mae": 439.7008336755647,
+          "nmae": 0.10267593534427712,
+          "observacoes": 487,
+          "rmse": 649.1184670177449
+        }
+      },
+      {
+        "lightgbm": {
+          "mae": 439.90055122654735,
+          "nmae": 0.09586851766595544,
+          "observacoes": 450,
+          "rmse": 667.947174421004
+        },
+        "media_7d": {
+          "mae": 490.3628840253132,
+          "nmae": 0.10686588748032601,
+          "observacoes": 450,
+          "rmse": 720.0746004142079
+        },
+        "mes": "2026-04",
+        "persistencia": {
+          "mae": 519.7576222222222,
+          "nmae": 0.11327194896458458,
+          "observacoes": 450,
+          "rmse": 788.2834458432922
+        }
+      },
+      {
+        "lightgbm": {
+          "mae": 479.80229009351,
+          "nmae": 0.10462621175712765,
+          "observacoes": 491,
+          "rmse": 688.304667139035
+        },
+        "media_7d": {
+          "mae": 460.31158215631984,
+          "nmae": 0.10037604668281058,
+          "observacoes": 491,
+          "rmse": 674.4714879608769
+        },
+        "mes": "2026-05",
+        "persistencia": {
+          "mae": 527.9007688391039,
+          "nmae": 0.11511461859956151,
+          "observacoes": 491,
+          "rmse": 812.7549790764645
+        }
+      },
+      {
+        "lightgbm": {
+          "mae": 403.4370509645392,
+          "nmae": 0.09461341419670632,
+          "observacoes": 501,
+          "rmse": 624.0401923565588
+        },
+        "media_7d": {
+          "mae": 415.90733183587633,
+          "nmae": 0.09753792459159515,
+          "observacoes": 501,
+          "rmse": 668.5978912566345
+        },
+        "mes": "2026-06",
+        "persistencia": {
+          "mae": 407.9982714570859,
+          "nmae": 0.09568310435697312,
+          "observacoes": 501,
+          "rmse": 657.9342668566941
+        }
+      },
+      {
+        "lightgbm": {
+          "mae": 462.49860994103415,
+          "nmae": 0.1011961442168289,
+          "observacoes": 497,
+          "rmse": 665.1146372142482
+        },
+        "media_7d": {
+          "mae": 461.40631391339207,
+          "nmae": 0.10095714642534402,
+          "observacoes": 497,
+          "rmse": 673.8354788878753
+        },
+        "mes": "2026-07",
+        "persistencia": {
+          "mae": 410.4337655935613,
+          "nmae": 0.08980419322721328,
+          "observacoes": 497,
+          "rmse": 680.1317841168855
+        }
+      },
+      {
+        "lightgbm": {
+          "mae": 352.60904762943716,
+          "nmae": 0.06915904827301506,
+          "observacoes": 515,
+          "rmse": 521.9453678851946
+        },
+        "media_7d": {
+          "mae": 348.3924262824403,
+          "nmae": 0.0683320203755561,
+          "observacoes": 515,
+          "rmse": 519.8250355998155
+        },
+        "mes": "2026-08",
+        "persistencia": {
+          "mae": 353.1894087378641,
+          "nmae": 0.06927287751870038,
+          "observacoes": 515,
+          "rmse": 568.4024675672069
+        }
+      },
+      {
+        "lightgbm": {
+          "mae": 427.3340907087577,
+          "nmae": 0.07765010359613327,
+          "observacoes": 494,
+          "rmse": 603.2650462676157
+        },
+        "media_7d": {
+          "mae": 311.64196791975047,
+          "nmae": 0.056627897516287565,
+          "observacoes": 494,
+          "rmse": 479.4203061548024
+        },
+        "mes": "2026-09",
+        "persistencia": {
+          "mae": 360.33608400809715,
+          "nmae": 0.0654760171514683,
+          "observacoes": 494,
+          "rmse": 594.9884648590571
+        }
+      },
+      {
+        "lightgbm": {
+          "mae": 397.1664434138185,
+          "nmae": 0.07157492780443882,
+          "observacoes": 504,
+          "rmse": 620.2667731073863
+        },
+        "media_7d": {
+          "mae": 453.9143481168306,
+          "nmae": 0.08180169104067538,
+          "observacoes": 504,
+          "rmse": 709.9359094863623
+        },
+        "mes": "2026-10",
+        "persistencia": {
+          "mae": 427.89345833333334,
+          "nmae": 0.07711236408834636,
+          "observacoes": 504,
+          "rmse": 683.7010203603536
+        }
+      }
+    ],
+    "skill_contra_persistencia": {
+      "lightgbm": 0.05072413768948114,
+      "media_7d": 0.007240333654882636,
+      "persistencia": 0.0
+    },
+    "total_mwh": {
+      "lightgbm": {
+        "mae": 434.7819592114055,
+        "nmae": 0.0946153882741253,
+        "observacoes": 4906,
+        "rmse": 645.7843631862274
+      },
+      "media_7d": {
+        "mae": 444.9527512835669,
+        "nmae": 0.09682871249463428,
+        "observacoes": 4906,
+        "rmse": 675.3660283399678
+      },
+      "persistencia": {
+        "mae": 432.73799684060333,
+        "nmae": 0.09417058993501777,
+        "observacoes": 4906,
+        "rmse": 680.2915662623096
+      }
+    }
+  },
+  "corte": {
+    "fracao_cortada": 0.2700701518504309,
+    "nao_realizada_gwh": 11793.077912,
+    "por_hora": {
+      "0": 0.0,
+      "1": 0.0,
+      "10": 0.37449605667305835,
+      "11": 0.35109516275545016,
+      "12": 0.3356178918847001,
+      "13": 0.25482556072956003,
+      "14": 0.1624505679122366,
+      "15": 0.09386445265178113,
+      "16": 0.04109268737358373,
+      "17": 0.011391521086416122,
+      "18": 0.0009162216414276584,
+      "19": 0.0,
+      "2": 0.0,
+      "20": 0.0,
+      "21": 0.0,
+      "22": 0.0,
+      "23": 0.0,
+      "3": 0.0,
+      "4": 0.0,
+      "5": 0.046239345484877695,
+      "6": 0.14951089976084497,
+      "7": 0.2825416272297021,
+      "8": 0.3412472569663511,
+      "9": 0.3699214043373777
+    },
+    "por_mes": [
+      {
+        "fracao_cortada": 0.1428675060740275,
+        "mes": "2025-01",
+        "nao_realizada_gwh": 208.524371,
+        "referencia_gwh": 1459.5647165,
+        "verificada_gwh": 1355.1351625
+      },
+      {
+        "fracao_cortada": 0.2961585649188351,
+        "mes": "2025-02",
+        "nao_realizada_gwh": 471.4889725,
+        "referencia_gwh": 1592.01532,
+        "verificada_gwh": 1201.9769285
+      },
+      {
+        "fracao_cortada": 0.14382238236834508,
+        "mes": "2025-03",
+        "nao_realizada_gwh": 243.95421100000002,
+        "referencia_gwh": 1696.218676,
+        "verificada_gwh": 1545.916768
+      },
+      {
+        "fracao_cortada": 0.13932976401074246,
+        "mes": "2025-04",
+        "nao_realizada_gwh": 235.637111,
+        "referencia_gwh": 1691.218762,
+        "verificada_gwh": 1531.7315705
+      },
+      {
+        "fracao_cortada": 0.27650125181888435,
+        "mes": "2025-05",
+        "nao_realizada_gwh": 432.9306935,
+        "referencia_gwh": 1565.7458715,
+        "verificada_gwh": 1274.348636
+      },
+      {
+        "fracao_cortada": 0.2618337423637525,
+        "mes": "2025-06",
+        "nao_realizada_gwh": 408.5405775,
+        "referencia_gwh": 1560.305306,
+        "verificada_gwh": 1239.0777295
+      },
+      {
+        "fracao_cortada": 0.3413910170828106,
+        "mes": "2025-07",
+        "nao_realizada_gwh": 586.384321,
+        "referencia_gwh": 1717.6325435,
+        "verificada_gwh": 1198.9074115
+      },
+      {
+        "fracao_cortada": 0.39018495148837495,
+        "mes": "2025-08",
+        "nao_realizada_gwh": 736.4438765,
+        "referencia_gwh": 1887.422551,
+        "verificada_gwh": 1230.109157
+      },
+      {
+        "fracao_cortada": 0.3550846692656785,
+        "mes": "2025-09",
+        "nao_realizada_gwh": 683.4710705,
+        "referencia_gwh": 1924.811544,
+        "verificada_gwh": 1368.546177
+      },
+      {
+        "fracao_cortada": 0.369620179118495,
+        "mes": "2025-10",
+        "nao_realizada_gwh": 787.0110105,
+        "referencia_gwh": 2129.242544,
+        "verificada_gwh": 1503.5823965
+      },
+      {
+        "fracao_cortada": 0.28781120866319254,
+        "mes": "2025-11",
+        "nao_realizada_gwh": 566.2005375,
+        "referencia_gwh": 1967.26368,
+        "verificada_gwh": 1566.5333135
+      },
+      {
+        "fracao_cortada": 0.16541762141987348,
+        "mes": "2025-12",
+        "nao_realizada_gwh": 319.398632,
+        "referencia_gwh": 1930.8621975,
+        "verificada_gwh": 1811.5367005
+      },
+      {
+        "fracao_cortada": 0.2341270308902852,
+        "mes": "2026-01",
+        "nao_realizada_gwh": 450.3294205,
+        "referencia_gwh": 1923.4405305,
+        "verificada_gwh": 1655.6707065
+      },
+      {
+        "fracao_cortada": 0.09931090303361277,
+        "mes": "2026-02",
+        "nao_realizada_gwh": 165.85596950000001,
+        "referencia_gwh": 1670.0680835,
+        "verificada_gwh": 1564.5090995
+      },
+      {
+        "fracao_cortada": 0.22383910113283667,
+        "mes": "2026-03",
+        "nao_realizada_gwh": 466.824387,
+        "referencia_gwh": 2085.535479,
+        "verificada_gwh": 1684.9741175
+      },
+      {
+        "fracao_cortada": 0.263094566313595,
+        "mes": "2026-04",
+        "nao_realizada_gwh": 543.253942,
+        "referencia_gwh": 2064.8618845,
+        "verificada_gwh": 1558.584739
+      },
+      {
+        "fracao_cortada": 0.31689983487792295,
+        "mes": "2026-05",
+        "nao_realizada_gwh": 713.551496,
+        "referencia_gwh": 2251.662568,
+        "verificada_gwh": 1529.977271
+      },
+      {
+        "fracao_cortada": 0.2438818507655247,
+        "mes": "2026-06",
+        "nao_realizada_gwh": 521.0088155,
+        "referencia_gwh": 2136.316474,
+        "verificada_gwh": 1616.334533
+      },
+      {
+        "fracao_cortada": 0.2882188676764417,
+        "mes": "2026-07",
+        "nao_realizada_gwh": 654.6755955,
+        "referencia_gwh": 2271.452944,
+        "verificada_gwh": 1625.367083
+      },
+      {
+        "fracao_cortada": 0.3350144678515997,
+        "mes": "2026-08",
+        "nao_realizada_gwh": 879.6607925,
+        "referencia_gwh": 2625.7397125,
+        "verificada_gwh": 1757.9495295
+      },
+      {
+        "fracao_cortada": 0.33862792364065314,
+        "mes": "2026-09",
+        "nao_realizada_gwh": 920.6153175000001,
+        "referencia_gwh": 2718.663327,
+        "verificada_gwh": 1814.1206965
+      },
+      {
+        "fracao_cortada": 0.2850944381209387,
+        "mes": "2026-10",
+        "nao_realizada_gwh": 797.3167915,
+        "referencia_gwh": 2796.6760655,
+        "verificada_gwh": 2024.2994285
+      }
+    ],
+    "por_razao": {
+      "confiabilidade": 0.17393614578877378,
+      "elétrica": 0.0974991319551964,
+      "energética": 0.7285573493292461,
+      "sem razão": 7.372926783730046e-06
+    },
+    "referencia_gwh": 43666.7207805
+  },
+  "dados": "reais: ONS, Dados Abertos, Restrição de Operação por Constrained-off de Usinas Fotovoltaicas, licença CC BY",
+  "linhas": 1547520,
+  "periodo": {
+    "fim": "2026-10",
+    "inicio": "2025-01"
+  },
+  "projeto": "p7-previsao-energia-solar",
+  "usinas": 59
+}
