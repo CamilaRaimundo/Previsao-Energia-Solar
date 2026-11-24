@@ -160,12 +160,6 @@ uv run pytest -m live p7-previsao-energia-solar      # 1 teste contra o ONS real
 - O período tem 22 meses, então o modelo viu cada estação do ano uma ou duas
   vezes.
 
-## Uso de IA
-
-Este projeto foi estruturado com apoio de ferramentas de IA generativa.
-Modelagem, regras de negócio, revisão do código e conclusões foram revisadas e
-validadas por Camila Pereira Raimundo.
-
 ## Autora
 
 Camila Pereira Raimundo. [LinkedIn](https://www.linkedin.com/in/camila-pereira-raimundo)
