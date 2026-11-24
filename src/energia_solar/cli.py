@@ -160,3 +160,25 @@ def analisar_comando(
         },
         resultados,
     )
+
+
+@app.command("corte-spark")
+@medir("p7", "corte_spark")
+def corte_spark_comando(
+    inicio: Annotated[str, typer.Option(help="AAAA-MM")] = INICIO,
+    fim: Annotated[str, typer.Option(help="AAAA-MM")] = FIM,
+    pasta: Annotated[Path, typer.Option()] = PASTA_BRUTA,
+) -> None:
+    """O corte mensal calculado em Spark (precisa do grupo opcional 'spark' e de Java)."""
+    from energia_solar.infrastructure import spark as sp
+
+    arquivos = [pasta / m.arquivo for m in meses_entre(_mes(inicio), _mes(fim))]
+    with sp.sessao() as sessao:
+        cortes = sp.corte_por_mes(sp.ler(sessao, arquivos))
+    atual().contar("meses", len(cortes))
+    tabela = Table(title="Corte de geração solar no Nordeste, em Spark")
+    for coluna in ("mês", "referência (GWh)", "cortada"):
+        tabela.add_column(coluna)
+    for c in cortes:
+        tabela.add_row(c.mes, f"{c.referencia_gwh:,.0f}", f"{c.fracao_cortada:.1%}")
+    console.print(tabela)
