@@ -123,6 +123,24 @@ flowchart LR
     C & A & P --> R[resultados.json]
 ```
 
+## A mesma conta em Spark
+
+O corte mensal também é calculado em **PySpark** (`infrastructure/spark.py`):
+leitura dos Parquet mensais, as mesmas regras de validação do leitor em pandas
+(negativo vira zero, linha repetida é erro, só o Nordeste) e agregação por mês.
+O teste compara os dois resultados no dado real: batem até a nona casa decimal,
+e a diferença que sobra é a ordem da soma em ponto flutuante.
+
+Duas escolhas de configuração que mostram o porquê de cada parâmetro:
+`spark.sql.shuffle.partitions` cai de 200 (pensado para cluster) para 8, porque
+num computador só 200 partições pequenas gastam mais em agendar tarefa do que
+em calcular; e a interface web do Spark fica desligada, para nada ficar exposto
+na rede.
+
+```bash
+uv run python -m energia_solar corte-spark      # precisa de Java 17 ou 21
+```
+
 ## Como rodar
 
 ```bash
