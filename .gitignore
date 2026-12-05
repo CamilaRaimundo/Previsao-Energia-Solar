@@ -67,3 +67,6 @@ Thumbs.db
 *.tfstate.*
 *.tfplan
 crash.log
+
+# Regras próprias deste projeto.
+data/bruto/
