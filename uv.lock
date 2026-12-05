@@ -248,7 +248,7 @@ requires-dist = [
     { name = "pyarrow", specifier = ">=17" },
     { name = "rich", specifier = ">=13.9" },
     { name = "scikit-learn", specifier = ">=1.5" },
-    { name = "shared", git = "https://github.com/CamilaRaimundo/biblioteca-comum?tag=v1.0.0" },
+    { name = "shared", git = "https://github.com/CamilaRaimundo/Biblioteca-Comum?tag=v1.0.0" },
     { name = "typer", specifier = ">=0.15" },
 ]
 
@@ -982,7 +982,7 @@ wheels = [
 [[package]]
 name = "shared"
 version = "1.0.0"
-source = { git = "https://github.com/CamilaRaimundo/biblioteca-comum?tag=v1.0.0#2683488188cae5d41132a1043bf626acc7d47aef" }
+source = { git = "https://github.com/CamilaRaimundo/Biblioteca-Comum?tag=v1.0.0#2683488188cae5d41132a1043bf626acc7d47aef" }
 dependencies = [
     { name = "duckdb" },
     { name = "faker" },

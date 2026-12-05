@@ -1,8 +1,8 @@
-# P7. Energia solar no Nordeste: previsão, corte e alerta de falha
+# Previsão de Energia Solar no Nordeste
 
-[![CI](https://github.com/CamilaRaimundo/p7-previsao-energia-solar/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/CamilaRaimundo/p7-previsao-energia-solar/actions/workflows/ci.yml)
+[![CI](https://github.com/CamilaRaimundo/Previsao-Energia-Solar/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/CamilaRaimundo/Previsao-Energia-Solar/actions/workflows/ci.yml)
 
-Parte do [portfólio de BI e ciência de dados](https://github.com/CamilaRaimundo/portfolio-dados) de Camila Pereira Raimundo. Site do projeto: [camila-raimundo-p7.vercel.app](https://camila-raimundo-p7.vercel.app).
+Parte do [Portfólio de Ciência de Dados](https://github.com/CamilaRaimundo/Portfolio-Ciencia-de-Dados) de Camila Pereira Raimundo. Site do projeto: [previsao-energia-solar.vercel.app](https://previsao-energia-solar.vercel.app).
 
 Projeto com **dado real e público do ONS**, cobrindo as 59 usinas e conjuntos
 fotovoltaicos centralizados do Nordeste, de janeiro de 2025 a outubro de
