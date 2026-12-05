@@ -1,5 +1,9 @@
 # P7. Energia solar no Nordeste: previsão, corte e alerta de falha
 
+[![CI](https://github.com/CamilaRaimundo/p7-previsao-energia-solar/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/CamilaRaimundo/p7-previsao-energia-solar/actions/workflows/ci.yml)
+
+Parte do [portfólio de BI e ciência de dados](https://github.com/CamilaRaimundo/portfolio-dados) de Camila Pereira Raimundo. Página do projeto no site: [camila-raimundo.vercel.app/p7](https://camila-raimundo.vercel.app/p7).
+
 Projeto com **dado real e público do ONS**, cobrindo as 59 usinas e conjuntos
 fotovoltaicos centralizados do Nordeste, de janeiro de 2025 a outubro de
 2026. Três perguntas:
@@ -144,8 +148,7 @@ uv run python -m energia_solar corte-spark      # precisa de Java 17 ou 21
 ## Como rodar
 
 ```bash
-uv sync --all-packages --all-groups
-cd p7-previsao-energia-solar
+uv sync --all-groups
 
 uv run python -m energia_solar baixar      # cerca de 30 MB, só o que falta
 uv run python -m energia_solar analisar    # corte, alertas, backtest e resultados
@@ -155,8 +158,8 @@ uv run python -m energia_solar backtest    # só o backtest, sem internet
 ## Como testar
 
 ```bash
-uv run pytest p7-previsao-energia-solar              # 45 testes, base sintética
-uv run pytest -m live p7-previsao-energia-solar      # 1 teste contra o ONS real
+uv run pytest -m "not live"   # 49 testes; 1 pula sem o dado bruto do ONS baixado
+uv run pytest -m live         # 1 teste contra o ONS real
 ```
 
 | Grupo | O que prova |
