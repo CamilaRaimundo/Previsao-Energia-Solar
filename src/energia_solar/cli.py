@@ -1,6 +1,6 @@
-"""Linha de comando do P7.
+"""Linha de comando da Energia Solar.
 
-p7 baixar       baixa os meses do ONS e grava o manifesto com SHA-256
+python -m energia_solar baixar       baixa os meses do ONS e grava o manifesto com SHA-256
 p7 analisar     corte, alertas e backtest; grava a série derivada e os resultados
 p7 backtest     só o backtest, a partir da série derivada (não precisa de internet)
 """
@@ -27,7 +27,7 @@ from shared.registro import configurar
 from shared.resultados import gravar_resultados
 
 app = typer.Typer(
-    help="P7: energia solar do Nordeste com dado aberto do ONS.",
+    help="Energia solar do Nordeste com dado aberto do ONS.",
     no_args_is_help=True,
     add_completion=False,
 )
@@ -92,7 +92,7 @@ def backtest_comando(serie: Annotated[Path, typer.Option()] = SERIE_DERIVADA) ->
 
 
 @app.command("analisar")
-@medir("p7", "analisar")
+@medir("energia_solar", "analisar")
 def analisar_comando(
     inicio: Annotated[str, typer.Option(help="AAAA-MM")] = INICIO,
     fim: Annotated[str, typer.Option(help="AAAA-MM")] = FIM,
@@ -130,7 +130,7 @@ def analisar_comando(
 
     gravar_resultados(
         {
-            "projeto": "p7-previsao-energia-solar",
+            "projeto": "Previsao-Energia-Solar",
             "dados": (
                 "reais: ONS, Dados Abertos, Restrição de Operação por Constrained-off de "
                 "Usinas Fotovoltaicas, licença CC BY"
@@ -163,7 +163,7 @@ def analisar_comando(
 
 
 @app.command("corte-spark")
-@medir("p7", "corte_spark")
+@medir("energia_solar", "corte_spark")
 def corte_spark_comando(
     inicio: Annotated[str, typer.Option(help="AAAA-MM")] = INICIO,
     fim: Annotated[str, typer.Option(help="AAAA-MM")] = FIM,

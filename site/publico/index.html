@@ -5,47 +5,74 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self'; style-src 'self'; font-src 'self'; script-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="light dark">
 <title>Previsão de Energia Solar no Nordeste | Camila Pereira Raimundo</title>
-<meta name="description" content="Previsão de Energia Solar no Nordeste: Quanto da energia solar possível a rede deixou de usar, e dá para prever o dia seguinte?">
-<link rel="preload" href="fontes/atkinson-hyperlegible-next-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="estilo.css">
+<meta name="description" content="Quanto da energia solar possível a rede deixou de usar, e dá para prever o dia seguinte?">
+<meta name="author" content="Camila Pereira Raimundo">
+<link rel="canonical" href="https://previsao-energia-solar.vercel.app">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Camila Pereira Raimundo">
+<meta property="og:title" content="Previsão de Energia Solar no Nordeste | Camila Pereira Raimundo">
+<meta property="og:description" content="Quanto da energia solar possível a rede deixou de usar, e dá para prever o dia seguinte?">
+<meta property="og:url" content="https://previsao-energia-solar.vercel.app">
+<meta property="og:image" content="https://previsao-energia-solar.vercel.app/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="/fontes/atkinson-hyperlegible-next-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/estilo.css">
 </head>
 <body>
 <svg class="definicoes" aria-hidden="true" focusable="false" width="0" height="0"><defs><pattern id="mm-fino" width="4" height="4" patternUnits="userSpaceOnUse"><path class="grade-fina" d="M4 0H0V4"/></pattern><pattern id="mm" width="20" height="20" patternUnits="userSpaceOnUse"><rect class="papel" width="20" height="20"/><rect width="20" height="20" fill="url(#mm-fino)"/><path class="grade-grossa" d="M20 0H0V20"/></pattern></defs></svg>
-<a class="pular" href="#conteudo">Pular para o projeto</a>
+<a class="pular" href="#conteudo">Pular para o resultado</a>
 <header class="topo">
   <div class="faixa">
-    <p class="subtitulo">Portfólio de Ciência de Dados, ciência de dados</p>
+    <p class="subtitulo"><a href="https://camila-raimundo.vercel.app">Camila Pereira Raimundo, Cientista de Dados</a></p>
     <h1>Previsão de Energia Solar no Nordeste</h1>
-    <p class="apresentacao">Projeto de Camila Pereira Raimundo. O gráfico e os números abaixo são gerados do resultado que o próprio projeto gravou ao rodar, sem número digitado à mão.</p>
-    <p class="acoes"><a class="botao" href="https://github.com/CamilaRaimundo/Previsao-Energia-Solar">Ver o código no GitHub</a> <a class="link" href="https://camila-raimundo.vercel.app">Todos os projetos</a> <a class="link" href="https://www.linkedin.com/in/camila-pereira-raimundo">LinkedIn</a></p>
+    <p class="pergunta">Quanto da energia solar possível a rede deixou de usar, e dá para prever o dia seguinte?</p>
+    <p class="origem"><span class="selo reais">Dados reais</span> <span class="fonte">ONS, Dados Abertos, restrição por constrained-off fotovoltaico (CC BY)</span></p>
+    <p class="acoes"><a class="botao" href="https://github.com/CamilaRaimundo/Previsao-Energia-Solar">Ver o código no GitHub</a> <a class="link" href="https://camila-raimundo.vercel.app">Todos os projetos</a></p>
   </div>
 </header>
 <main id="conteudo">
-  <section class="faixa" aria-label="Projeto">
-    
-<article class="projeto" id="previsao-energia-solar" aria-labelledby="titulo-previsao-energia-solar">
-  <div class="projeto-texto">
-    <h3 id="titulo-previsao-energia-solar">Previsão de Energia Solar no Nordeste</h3>
-    <p class="pergunta">Quanto da energia solar possível a rede deixou de usar, e dá para prever o dia seguinte?</p>
-    <p><span class="selo reais">Dados reais</span> <span class="fonte">ONS, Dados Abertos, restrição por constrained-off fotovoltaico (CC BY)</span></p>
-    <dl class="numeros"><div class="numero"><dt>27,0%</dt><dd>da energia solar possível foi cortada em 22 meses</dd></div><div class="numero"><dt>1.843</dt><dd>alertas que só apareceriam pela geração medida: corte da rede, não falha</dd></div><div class="numero"><dt>5,1%</dt><dd>de ganho sobre a persistência, sem previsão do tempo</dd></div></dl>
-    <p class="achado">O pior mês foi 2025-08, com 39,0% cortado.</p>
-    <ul class="ferramentas" aria-label="Ferramentas"><li>dado aberto do ONS</li><li>LightGBM</li><li>backtest</li><li>pandas</li></ul>
-    <p class="acoes"><a class="link" href="https://github.com/CamilaRaimundo/Previsao-Energia-Solar">Código no GitHub</a></p>
-  </div>
-  <figure class="projeto-grafico">
+  <section class="faixa resultado" aria-labelledby="titulo-resultado">
+    <div class="projeto-texto">
+      <h2 id="titulo-resultado">Resultado</h2>
+      <dl class="numeros"><div class="numero"><dt>27,0%</dt><dd>da energia solar possível foi cortada em 22 meses</dd></div><div class="numero"><dt>1.843</dt><dd>alertas que só apareceriam pela geração medida: corte da rede, não falha</dd></div><div class="numero"><dt>5,1%</dt><dd>de ganho sobre a persistência, sem previsão do tempo</dd></div></dl>
+      <p class="achado">O pior mês foi 2025-08, com 39,0% cortado.</p>
+    </div>
+    <figure class="projeto-grafico">
     <svg class="grafico" viewBox="0 0 560 244" role="img" aria-label="Fração da geração solar cortada por mês no Nordeste"><title>Fração da geração solar cortada por mês no Nordeste</title><desc>Colunas mensais com a fração da geração de referência que não foi realizada por corte.</desc><rect class="folha" x="0" y="0" width="560" height="244" fill="url(#mm)"/><line class="eixo" x1="72" y1="192" x2="544" y2="192"/><text class="rotulo" x="66.0" y="28.0" text-anchor="end">39%</text><text class="rotulo" x="66.0" y="196.0" text-anchor="end">0%</text><text class="rotulo" x="72.0" y="216.0" text-anchor="start">2025-01</text><text class="rotulo" x="544.0" y="216.0" text-anchor="end">2026-10</text><rect class="barra" x="74.0" y="130.5" width="17.5" height="61.5"/><rect class="barra" x="95.5" y="64.5" width="17.5" height="127.5"/><rect class="barra" x="116.9" y="130.1" width="17.5" height="61.9"/><rect class="barra" x="138.4" y="132.0" width="17.5" height="60.0"/><rect class="barra" x="159.8" y="72.9" width="17.5" height="119.1"/><rect class="barra" x="181.3" y="79.3" width="17.5" height="112.7"/><rect class="barra" x="202.7" y="45.0" width="17.5" height="147.0"/><rect class="barra destaque" x="224.2" y="24.0" width="17.5" height="168.0"/><rect class="barra" x="245.6" y="39.1" width="17.5" height="152.9"/><rect class="barra" x="267.1" y="32.9" width="17.5" height="159.1"/><rect class="barra" x="288.5" y="68.1" width="17.5" height="123.9"/><rect class="barra" x="310.0" y="120.8" width="17.5" height="71.2"/><rect class="barra" x="331.5" y="91.2" width="17.5" height="100.8"/><rect class="barra" x="352.9" y="149.2" width="17.5" height="42.8"/><rect class="barra" x="374.4" y="95.6" width="17.5" height="96.4"/><rect class="barra" x="395.8" y="78.7" width="17.5" height="113.3"/><rect class="barra" x="417.3" y="55.6" width="17.5" height="136.4"/><rect class="barra" x="438.7" y="87.0" width="17.5" height="105.0"/><rect class="barra" x="460.2" y="67.9" width="17.5" height="124.1"/><rect class="barra" x="481.6" y="47.8" width="17.5" height="144.2"/><rect class="barra" x="503.1" y="46.2" width="17.5" height="145.8"/><rect class="barra" x="524.5" y="69.2" width="17.5" height="122.8"/><text class="anotacao" x="16.0" y="240.0" text-anchor="start">pior mês: 2025-08, 39,0%</text></svg>
     <details>
       <summary>Ver os números do gráfico</summary>
       <div class="tabela-rolagem"><table><tbody><tr><th scope="row">2025-01</th><td>14,3%</td></tr><tr><th scope="row">2025-02</th><td>29,6%</td></tr><tr><th scope="row">2025-03</th><td>14,4%</td></tr><tr><th scope="row">2025-04</th><td>13,9%</td></tr><tr><th scope="row">2025-05</th><td>27,7%</td></tr><tr><th scope="row">2025-06</th><td>26,2%</td></tr><tr><th scope="row">2025-07</th><td>34,1%</td></tr><tr><th scope="row">2025-08</th><td>39,0%</td></tr><tr><th scope="row">2025-09</th><td>35,5%</td></tr><tr><th scope="row">2025-10</th><td>37,0%</td></tr><tr><th scope="row">2025-11</th><td>28,8%</td></tr><tr><th scope="row">2025-12</th><td>16,5%</td></tr><tr><th scope="row">2026-01</th><td>23,4%</td></tr><tr><th scope="row">2026-02</th><td>9,9%</td></tr><tr><th scope="row">2026-03</th><td>22,4%</td></tr><tr><th scope="row">2026-04</th><td>26,3%</td></tr><tr><th scope="row">2026-05</th><td>31,7%</td></tr><tr><th scope="row">2026-06</th><td>24,4%</td></tr><tr><th scope="row">2026-07</th><td>28,8%</td></tr><tr><th scope="row">2026-08</th><td>33,5%</td></tr><tr><th scope="row">2026-09</th><td>33,9%</td></tr><tr><th scope="row">2026-10</th><td>28,5%</td></tr></tbody></table></div>
     </details>
   </figure>
-</article>
   </section>
+  <section class="faixa secao" aria-labelledby="titulo-metodo">
+    <h2 id="titulo-metodo">Como foi feito</h2>
+    <ol class="metodo"><li><h3>Prever o recurso, não o despacho</h3><p>O alvo é a geração de referência do ONS, o que a usina geraria sem limitação. A medida mistura sol com decisão de operação.</p></li><li><h3>Fator de capacidade</h3><p>O parque cresceu muito no período. Prever a fração da capacidade evita que o modelo tenha de extrapolar um nível que nunca viu.</p></li><li><h3>Tudo defasado em 24 horas</h3><p>Um teste troca os valores posteriores ao horário da previsão e confere que nenhuma variável muda.</p></li><li><h3>Falha separada de corte</h3><p>O alerta compara a usina com as vizinhas: se todas caem juntas é corte da rede; se cai uma só, é investigação.</p></li></ol>
+    <ul class="ferramentas" aria-label="Ferramentas"><li>dado aberto do ONS</li><li>LightGBM</li><li>backtest</li><li>pandas</li></ul>
+  </section>
+  <section class="faixa secao" aria-labelledby="titulo-limites">
+    <h2 id="titulo-limites">Até onde vale</h2>
+    <ul class="limites"><li>Sem previsão do tempo, o ganho sobre repetir o dia anterior é pequeno. Está medido e publicado.</li><li>A geração de referência é uma estimativa do ONS, não uma medida direta do sol.</li><li>O período é curto: o modelo viu cada estação uma ou duas vezes.</li></ul>
+  </section>
+  <nav class="faixa vizinhos" aria-label="Outros projetos">
+    <a href="https://teste-ab-de-mensagens.vercel.app"><span>Anterior</span> Teste A/B de Mensagens</a>
+    <a href="https://mercado-de-dados.vercel.app"><span>Próximo</span> Mercado de Dados no Brasil</a>
+  </nav>
 </main>
-<footer class="faixa rodape">
-  <p>Dados reais: ONS, Dados Abertos (CC BY); State of Data Brazil, Data Hackers e Bain &amp; Company (CC BY-NC-SA 4.0). Fontes tipográficas Atkinson Hyperlegible Next e IBM Plex Mono, licença SIL OFL 1.1.</p>
+<footer class="rodape">
+  <div class="faixa">
+    <p class="contato"><a href="https://www.linkedin.com/in/camila-pereira-raimundo">LinkedIn</a> <a href="https://github.com/CamilaRaimundo">GitHub</a></p>
+    <p>ONS, Dados Abertos, CC BY.</p>
+    <p>Fontes tipográficas Atkinson Hyperlegible Next e IBM Plex Mono, licença SIL OFL 1.1.</p>
+  </div>
 </footer>
 </body>
 </html>

@@ -1,7 +1,7 @@
 """Confere, contra o ONS de verdade, que o formato da base não mudou.
 
 Marcado como `live`: precisa de internet e fica fora do CI rápido. Roda com
-`uv run pytest -m live p7-previsao-energia-solar`.
+`uv run pytest -m live`.
 """
 
 from __future__ import annotations

@@ -19,7 +19,7 @@ PASTA_BRUTA = Path(__file__).resolve().parents[2] / "data" / "bruto"
 
 @pytest.fixture(scope="module")
 def spark():
-    with sp.sessao("p7-teste", particoes=2) as sessao:
+    with sp.sessao("energia-solar-teste", particoes=2) as sessao:
         yield sessao
 
 
