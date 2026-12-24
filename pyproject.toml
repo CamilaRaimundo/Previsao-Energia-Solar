@@ -1,4 +1,4 @@
-# P7: Previsão de energia solar e alerta de falha, com dado aberto do ONS.
+# Previsão de energia solar e alerta de falha, com dado aberto do ONS.
 #
 # Usa a base de restrição de operação (constrained-off) das usinas
 # fotovoltaicas do Nordeste: geração verificada, geração de referência (o que
@@ -9,7 +9,7 @@
 [project]
 name = "energia-solar"
 version = "1.0.0"
-description = "P7: previsão D+1, corte de geração e alerta de falha em usinas solares do ONS"
+description = "Previsão D+1, corte de geração e alerta de falha em usinas solares do ONS"
 requires-python = ">=3.12,<3.13"
 dependencies = [
     "shared",
@@ -18,7 +18,7 @@ dependencies = [
     "pyarrow>=17",
     "lightgbm>=4.5",
     # LGBMRegressor e a interface scikit-learn do LightGBM, que exige o pacote.
-    # No monorepo ele chegava de carona pelo P5.
+    # No monorepo ele chegava de carona pela Propensão a Pagamento.
     "scikit-learn>=1.5",
     "httpx>=0.27",
     "typer>=0.15",

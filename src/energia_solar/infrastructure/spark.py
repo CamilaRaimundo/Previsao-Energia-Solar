@@ -31,7 +31,7 @@ COLUNAS_NAO_NEGATIVAS = ("val_geracao", "val_disponibilidade", "val_geracaorefer
 
 
 @contextmanager
-def sessao(nome: str = "p7-corte", particoes: int = 8) -> Iterator[SparkSession]:
+def sessao(nome: str = "energia-solar-corte", particoes: int = 8) -> Iterator[SparkSession]:
     """Sessão local com o mínimo de configuração explícita.
 
     `spark.sql.shuffle.partitions` cai de 200 (padrão de cluster) para 8: com um
