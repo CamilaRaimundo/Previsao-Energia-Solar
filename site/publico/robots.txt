@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://previsao-energia-solar.vercel.app/sitemap.xml
