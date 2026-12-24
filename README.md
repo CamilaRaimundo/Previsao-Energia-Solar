@@ -20,6 +20,8 @@ fotovoltaicos centralizados do Nordeste, de janeiro de 2025 a outubro de
 > arquivo baixado. A série horária derivada (`data/derivado/`) fica no
 > repositório para o backtest rodar sem internet.
 
+![O pior mês foi 2025-08, com 39,0% cortado.](docs/resultado.png)
+
 ## Por que este projeto existe
 
 Retoma o tema da minha iniciação científica: previsão de geração solar. As
@@ -93,7 +95,7 @@ falha, manutenção ou problema de medição. Dos 816:
 52 das 59 usinas tiveram pelo menos um alerta no período. O projeto não
 publica nome de usina: alerta estatístico não é prova de falha.
 
-## Cinco decisões que caem em entrevista
+## Cinco decisões do projeto
 
 **1. Prever o recurso, não a geração medida.** O alvo é a geração de
 referência, que o ONS calcula como "o que a usina geraria sem limitação". A

@@ -1,4 +1,4 @@
-# Guia de estudo do P7
+# Guia de estudo da Energia Solar
 
 Este é o projeto com dado real, e o que mais rende conversa em entrevista do
 setor elétrico e de qualquer vaga de séries temporais. A pergunta-chave que
